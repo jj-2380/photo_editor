@@ -1,0 +1,8 @@
+.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+release/
+debug/
+.vscode/
+.vs/
